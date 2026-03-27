@@ -1,0 +1,53 @@
+﻿# Build outputs
+build/
+*.apk
+*.aar
+*.jar
+
+# Gradle build cache
+.gradle/
+gradle-cache/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Android plugin cache
+android-plugin-cache/
+
+# Kotlin compiler output
+kotlin/
+*.kotlin_builtins
+
+# Test and coverage reports
+build/test-results/
+coverage/
+.jacoco/
+
+# Local configuration
+local.properties
+gradle.properties.local
+*.env
+*.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+*.log
+*.db
+*.sqlite
+*.backup
+.secrets/
+
+# Gradle wrapper (preserve the jar file)
+gradle/
+!gradle/wrapper/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradle/libs.versions.toml
